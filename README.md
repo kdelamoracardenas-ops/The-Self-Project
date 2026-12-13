@@ -8,7 +8,7 @@
 
 One or two sentences about what your site keeps track of and who would use it.
 
-A mindfullness excercise tracker and log for iindividuals interested in working on themselves and their wellbeing. Lesrn about wellness exercises and log your reflections.
+A mindfullness excercise tracker and log for individuals interested in working on themselves and their wellbeing. Learn about wellness exercises and log your reflections.
 
 **Database design**
 
