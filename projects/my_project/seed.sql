@@ -32,25 +32,25 @@ INSERT INTO exercises (exercise_id, exercise_name, exercise_description, exercis
            (10, 'Cardio', 'A form of exercise that increases heart rate and improves cardiovascular health', 'Endurance', 30);
           
 INSERT INTO user_exercises (user_exercise_id, exercise_id, completion_date, actual_duration_minutes) VALUES
-           (1, 2, '2026-01-05', 10),
-           (2, 3, '2026-01-08', 15),
-           (3, 9, '2026-01-12', 20),
-           (4, 8, '2026-02-01', 25),
-           (5, 7, '2026-02-03', 30),
+           (1, 1, '2026-01-05', 10),
+           (2, 2, '2026-01-08', 15),
+           (3, 3, '2026-01-12', 20),
+           (4, 4, '2026-02-01', 25),
+           (5, 5, '2026-02-03', 30),
            (6, 6, '2026-02-15', 45),
-           (7, 5, '2026-03-02', 15),
-           (8, 1, '2026-03-10', 20),
-           (9, 4, '2026-03-15', 15),
+           (7, 7, '2026-03-02', 15),
+           (8, 8, '2026-03-10', 20),
+           (9, 9, '2026-03-15', 15),
            (10, 10,'2026-03-20', 30);
 
 INSERT INTO reflection_entries (reflection_id, user_exercise_id, reflection_text, reflection_date, mood_rating) VALUES
-           (1, 2, 'I felt a sense of calm and gratitude after journaling.', '2026-01-05', 2),
-           (2, 3, 'Qigong helped me feel more centered and focused.', '2026-01-08', 5),
-           (3, 9, 'Stretching improved my flexibility and reduced tension.', '2026-01-12', 4),
-           (4, 8, 'Sound meditation was soothing and helped me relax.', '2026-02-01', 5),
-           (5, 7, 'Affirmations boosted my confidence and positivity.', '2026-02-03', 4),
+           (1, 1, 'I felt a sense of calm and gratitude after journaling.', '2026-01-05', 2),
+           (2, 2, 'Qigong helped me feel more centered and focused.', '2026-01-08', 5),
+           (3, 3, 'Stretching improved my flexibility and reduced tension.', '2026-01-12', 4),
+           (4, 4, 'Sound meditation was soothing and helped me relax.', '2026-02-01', 5),
+           (5, 5, 'Affirmations boosted my confidence and positivity.', '2026-02-03', 4),
            (6, 6, 'Weight training was challenging but rewarding.', '2026-02-15', 5),
            (7, 7, 'Affirmation practice helped me stay motivated.', '2026-03-02', 4),
-           (8, 1, 'Guided meditation brought a sense of peace and clarity.', '2026-03-10', 5),
-           (9, 4, 'Tai Chi improved my balance and coordination.', '2026-03-15', 4),
+           (8, 8, 'Guided meditation brought a sense of peace and clarity.', '2026-03-10', 5),
+           (9, 9, 'Tai Chi improved my balance and coordination.', '2026-03-15', 4),
            (10,10,'Cardio left me feeling energized and accomplished.', '2026-03-20', 5);
