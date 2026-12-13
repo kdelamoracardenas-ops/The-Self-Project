@@ -12,9 +12,8 @@
 -- provides choices creating reflection dropdown
 
 SELECT
-   user.exercises.user_exercise_id AS id,
-   exercises.exercise_name || '-' ||
-   user_exercises.completion_date AS label
+   user_exercises.user_exercise_id AS id,
+   exercises.exercise_name 
 FROM user_exercises
 JOIN exercises ON user_exercises.exercise_id = exercises.exercise_id
 ORDER BY user_exercises.completion_date DESC;
