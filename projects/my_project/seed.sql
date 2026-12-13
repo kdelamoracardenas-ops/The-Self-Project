@@ -44,13 +44,13 @@ INSERT INTO user_exercises (user_exercise_id, exercise_id, completion_date, actu
            (10, 10,'2026-03-20', 30);
 
 INSERT INTO reflection_entries (reflection_id, user_exercise_id, reflection_text, reflection_date, mood_rating) VALUES
-           (1, 1, 'I felt a sense of calm and gratitude after journaling.', '2026-01-05', 2),
-           (2, 2, 'Qigong helped me feel more centered and focused.', '2026-01-08', 5),
-           (3, 3, 'Stretching improved my flexibility and reduced tension.', '2026-01-12', 4),
-           (4, 4, 'Sound meditation was soothing and helped me relax.', '2026-02-01', 5),
-           (5, 5, 'Affirmations boosted my confidence and positivity.', '2026-02-03', 4),
+           (1, 1, 'Guided meditation helped me feel calm and relaxed', '2026-01-05', 2),
+           (2, 2, 'Gratitude journaling helped me appreciate the positive things in my life', '2026-01-08', 5),
+           (3, 3, 'Qigong helped me feel more centered and focused', '2026-01-12', 4),
+           (4, 4, 'Tai Chi improved my balance and coordination ', '2026-02-01', 5),
+           (5, 5, 'Yoga helped improve my flexibility and reduce tension', '2026-02-03', 4),
            (6, 6, 'Weight training was challenging but rewarding.', '2026-02-15', 5),
            (7, 7, 'Affirmation practice helped me stay motivated.', '2026-03-02', 4),
-           (8, 8, 'Guided meditation brought a sense of peace and clarity.', '2026-03-10', 5),
-           (9, 9, 'Tai Chi improved my balance and coordination.', '2026-03-15', 4),
+           (8, 8, 'Sound healing was soothing and helped me relax', '2026-03-10', 5),
+           (9, 9, 'Mobility and stretching helped reduce muscle stiffness.', '2026-03-15', 4),
            (10,10,'Cardio left me feeling energized and accomplished.', '2026-03-20', 5);
