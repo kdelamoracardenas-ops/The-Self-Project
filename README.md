@@ -3,7 +3,7 @@
 
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
-**Live site:** https://your-app-name.onrender.com
+**Live site:** https://the-self-project.onrender.com/
 **Built by:** Kimberly De La Mora Cardenas, CIS 4720
 
 One or two sentences about what your site keeps track of and who would use it.
