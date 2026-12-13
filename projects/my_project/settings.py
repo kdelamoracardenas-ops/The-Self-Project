@@ -20,10 +20,10 @@ BROWSE_INTRO = "Every wellnesss exercise to fuel your body and restore your mind
 DETAIL_RELATED_TITLE = "User Reflections"
 DETAIL_RELATED_EMPTY = "Nothing related to this one yet."
 
-SEARCH_HINT = "Search by exercise name."
+SEARCH_HINT = "Search by exercise name"
 
 REPORT_TITLE = "Wellness Exercises by Category"
-REPORT_INTRO = "A log of all exercise categories and their average duration, to help you choose the right exercise for you."
+REPORT_INTRO = "A log of all exercise categories and their average duration, to help you choose the right exercise for your needs."
 
 ADD_TITLE = "Add A Mindful Reflection"
 
