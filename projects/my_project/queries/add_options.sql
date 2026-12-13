@@ -9,4 +9,13 @@
    The library version: projects/library_example/queries/add_author_options.sql
    Write your SQL below this comment. */
 
+-- provides choices creating reflection dropdown
 
+SELECT
+   user.exercises.user_exercise_id AS id,
+   exercises.exercise_name || '-' ||
+   user_exercises.completion_date AS label
+FROM user_exercises
+JOIN exercises ON user_exercises.exercise_id = exercises.exercise_id
+ORDER BY user_exercises.completion_date DESC;
+   

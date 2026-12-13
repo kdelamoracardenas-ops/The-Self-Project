@@ -44,8 +44,8 @@ ADD_TITLE = "Add A Mindful Reflection"
 #       {"name": "pages", "label": "Pages", "type": "number"},
 #   ]
 ADD_FORM = [
-    {"name": "exercise_name", "label": "Exercise Name", "type": "text", "required": True},
-    {"name": "exercise_category", "label": "Exercise Category", "type": "text", "required": True},
-    {"name": "exercise_description", "label": "Exercise Description", "type": "text"},
-    {"name": "duration_minutes", "label": "Duration (minutes)", "type": "number"},  
+    {"name": "user_exercise_id", "label": "Which exercise did you try?", "type": "select", "options":"queries/add_options.sql", "required": True},
+    {"name": "reflection_text", "label": "Your Reflection", "type": "text", "required": True},
+    {"name": "mood_rating", "label": "How did you feel? (1-5)", "type": "number", "required": True},
+    {"name": "reflection_date", "label": "Date of Reflection", "type": "date", "required": True},  
 ]

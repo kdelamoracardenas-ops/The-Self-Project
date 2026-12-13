@@ -6,6 +6,6 @@
 
    The library version: projects/library_example/queries/add.sql
    Write your SQL below this comment. */
-
-Insert into exercises (exercise_name, exercise_description, exercise_category, duration_minutes) 
-Values (:exercise_name, :exercise_description, :exercise_category, :duration_minutes);
+-- adding reflections on exercises
+Insert into reflection_entries (user_exercise_id, reflection_text, reflection_date, mood_rating) 
+Values (:user_exercise_id, :reflection_text, :reflection_date, :mood_rating);
