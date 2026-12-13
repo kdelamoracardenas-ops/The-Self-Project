@@ -22,6 +22,9 @@
    Write your CREATE TABLE statements below this line.
    ========================================================================== */
 
+/* Created tables putting the parent or excersises table first to point at table that already exists*/
+
+
 CREATE TABLE exercises(
   exercise_id INTEGER PRIMARY KEY,
   exercise_name TEXT,
@@ -46,12 +49,12 @@ CREATE TABLE reflection_entries(
   mood_rating INTEGER,
   FOREIGN KEY (user_exercise_id) REFERENCES user_exercises(user_exercise_id)
 );
-
+-- creating a view of the catalog to qury like a table
 CREATE VIEW exercise_catalog AS
 SELECT exercises.exercise_id, exercises.exercise_name, exercises.exercise_description,exercises.exercise_category, exercises.duration_minutes, user_exercises.completion_date
 FROM exercises
 LEFT JOIN user_exercises ON exercises.exercise_id = user_exercises.exercise_id;
-
+-- triger if exercise name is null or spaces refuses bad rows
 CREATE TRIGGER check_exercise_name
 BEFORE INSERT ON exercises
 FOR EACH ROW

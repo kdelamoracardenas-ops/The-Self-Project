@@ -1,5 +1,5 @@
 # My Capstone Project
-## The Mind Project
+## The Self Project
 
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
@@ -8,7 +8,7 @@
 
 One or two sentences about what your site keeps track of and who would use it.
 
-A mindfullness excercise tracker and log for iindividuals interested in working on themselves and their wellbeing.
+A mindfullness excercise tracker and log for iindividuals interested in working on themselves and their wellbeing. Lesrn about wellness exercises and log your reflections.
 
 **Database design**
 
