@@ -15,7 +15,7 @@ ITEM = "Exercise"
 ITEMS = "Exercises"
 
 BROWSE_TITLE = "All exercises"
-BROWSE_INTRO = "Every wellnesss exercise to fuel your body and restore your mind, in order by date added. Click one to see its details and related information."
+BROWSE_INTRO = "Every wellnesss exercise to fuel your body and restore your mind. Click to see details and related information."
 
 DETAIL_RELATED_TITLE = "User Reflections"
 DETAIL_RELATED_EMPTY = "Nothing related to this one yet."
